@@ -18,7 +18,7 @@ Use this skill when building or debugging media workflows (video transcoding/HLS
 - **Rixl UI llms.txt:** https://ui.rixl.com/llms.txt
 - **REST API base URL:** `https://api.rixl.com`
 - **OpenAPI 3.1 spec:** https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml
-- **Hosted MCP server (read-only):** `https://api.rixl.com/mcp`
+- **Hosted MCP server:** `https://api.rixl.com/mcp` (multi-platform plugins & skills at https://github.com/rixlhq/skills)
 
 ## Official SDK Packages
 

@@ -30,7 +30,12 @@ Use this skill when building or debugging media workflows (video transcoding/HLS
 
 ## Connecting the Rixl MCP Server
 
-Create a project API key in the Rixl dashboard (`Project > API Keys`) with the `mcp-readonly` policy attached, and connect your MCP client to `https://api.rixl.com/mcp`.
+Create a project API key in the RIXL Media Cloud dashboard (`Project > API Keys`), and connect your MCP client to `https://api.rixl.com/mcp`.
+
+### Example Prompts
+- "Transcode this video to adaptive HLS via RIXL Media Cloud and return the playback URL"
+- "Show my top 5 videos by viewer engagement and drop-off points this month"
+- "Optimize and deliver responsive images from my RIXL content feed"
 
 Or install via the official skills plugin (`https://github.com/rixlhq/skills`):
 

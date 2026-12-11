@@ -1,6 +1,6 @@
 ---
 name: api
-description: "Rixl Media Platform JavaScript/TypeScript SDK (@rixl/sdk) and React Media SDK (@rixl/media-react) for video, image, and feed APIs"
+description: "RIXL Media Cloud JavaScript/TypeScript SDK (@rixl/sdk) and React Media SDK (@rixl/media-react) for video, image, and feed APIs"
 metadata:
   languages: "javascript"
   versions: "0.51.0"
@@ -9,9 +9,9 @@ metadata:
   source: maintainer
   tags: "rixl,media,video,image,feeds,sdk,openapi,mcp"
 ---
-# Rixl Media Platform SDK (JavaScript / TypeScript)
+# RIXL Media Cloud SDK (JavaScript / TypeScript)
 
-Rixl is a unified media and cloud infrastructure platform for video transcoding, AVIF image optimization, feeds, analytics, and global delivery.
+RIXL Media Cloud helps teams upload, transcode, optimize, and deliver videos, images, and content feeds globally for video transcoding, AVIF image optimization, feeds, analytics, and global delivery.
 
 - **Website:** https://rixl.com
 - **Developer Docs:** https://developers.rixl.com

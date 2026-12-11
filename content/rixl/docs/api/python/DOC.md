@@ -1,6 +1,6 @@
 ---
 name: api
-description: "Rixl Media Platform Python SDK (rixl) async Kiota client for video, image, feed, and organization APIs"
+description: "RIXL Media Cloud Python SDK (rixl) async Kiota client for video, image, feed, and organization APIs"
 metadata:
   languages: "python"
   versions: "1.5.0"
@@ -9,7 +9,7 @@ metadata:
   source: maintainer
   tags: "rixl,media,video,image,feeds,sdk,python,openapi"
 ---
-# Rixl Media Platform SDK (Python)
+# RIXL Media Cloud SDK (Python)
 
 Official async Python client (`rixl`) for the Rixl REST API, generated with Microsoft Kiota. Requires Python 3.10+.
 

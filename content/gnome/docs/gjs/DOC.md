@@ -4,6 +4,7 @@ description: Run GJS JavaScript modules from the command line and query file met
 metadata:
   languages: "javascript"
   versions: "1.82.3"
+  revision: 1
   source: community
   tags: "gnome,gjs,gio,glib,javascript,esm"
   updated-on: "2026-12-26"

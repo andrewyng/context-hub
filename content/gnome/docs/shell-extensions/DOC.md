@@ -4,6 +4,7 @@ description: Create a GNOME Shell 48 extension in JavaScript, manage a panel ind
 metadata:
   languages: "javascript"
   versions: "48.7"
+  revision: 1
   source: community
   tags: "gnome,gnome-shell,extensions,gjs,javascript,panel"
   updated-on: "2026-12-26"

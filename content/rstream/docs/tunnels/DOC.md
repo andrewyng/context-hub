@@ -1,13 +1,13 @@
 ---
 name: tunnels
-description: "The Python SDK for rstream tunnels serves FastAPI directly over an outbound connection without a local listening port. A private tunnel gives an authorised client access to the application by name."
+description: "The Python SDK for rstream tunnels serves FastAPI directly through an ASGI adapter without a local listening port. Both processes connect outbound. The caller dials the private service by name."
 metadata:
   languages: "python"
   versions: "0.9.0"
-  revision: 1
+  revision: 2
   updated-on: "2026-12-27"
   source: community
-  tags: "rstream,rstreamlabs-rstream,python,asgi,fastapi,private-tunnels"
+  tags: "rstream,rstreamlabs-rstream,python,asgi,fastapi,private-tunnels,bytestream"
 ---
 
 # Private access to FastAPI with rstream
@@ -66,9 +66,11 @@ if __name__ == "__main__":
 
 The application enters its lifespan context explicitly. The adapter handles HTTP/1.1 requests. It does not dispatch ASGI lifespan or WebSocket events.
 
+The client owns the control channel returned by `await client.connect()`. Keep the channel open while serving requests. In version 0.9.0, `await control.create_tunnel(...)` returns a `BytestreamTunnel`. Assign it to a variable and pass it directly to the ASGI adapter. Using the tunnel itself in an `async with` statement raises a `TypeError`.
+
 ## Request an item
 
-Once the tunnel is ready, run the following as `python caller.py` on the client machine. The call to `dial` returns a byte stream. A single HTTP/1.1 request with `Connection: close` is enough to read the response to EOF.
+Once the tunnel is ready, run the following as `python caller.py` on the client machine. The caller uses `await client.dial("inventory-api")` directly, without opening a control channel. The resulting stream supports `async with`. A single HTTP/1.1 request with `Connection: close` is enough to read the response to EOF.
 
 ```python
 import asyncio
